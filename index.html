@@ -276,7 +276,7 @@
       document.getElementById('loginContainer').style.display = 'none';
       document.getElementById('userBar').style.display = 'flex';
       document.getElementById('userNameLabel').innerText = (teacher && teacher.name) ? teacher.name : '教員';
-      document.getElementById('adminBadge').style.display = (teacher && teacher.role === '管理者') ? 'inline-block' : 'none';
+      document.getElementById('adminBadge').style.display = (teacher && teacher.role === 'admin') ? 'inline-block' : 'none';
       document.getElementById('mainAppArea').style.display = 'block';
       document.getElementById('statusBar').innerText = `✅ データベース接続完了（項目マスター取得済）`;
     }
